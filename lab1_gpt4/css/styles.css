@@ -1,0 +1,696 @@
+/* Подключение шрифтов */
+@font-face {
+  font-family: "ManropeBold";
+  src: url(../fonts/Manrope-Bold.ttf);
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url(../fonts/Manrope-Regular.ttf);
+}
+
+@font-face {
+  font-family: "ManropeLight";
+  src: url(../fonts/Manrope-Light.ttf);
+}
+
+/* Сброс базовых стилей */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
+  outline: none;
+}
+
+/* Общие стили для всего приложения */
+
+body {
+  background: #031b34;
+  padding: 0 2rem;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a,
+button {
+  cursor: pointer;
+  transition: all 0.3s ease-out;
+  -webkit-transition: all 0.3s ease-out;
+  -moz-transition: all 0.3s ease-out;
+  -ms-transition: all 0.3s ease-out;
+  -o-transition: all 0.3s ease-out;
+}
+
+a:hover,
+button:hover {
+  transition: all 0.3s ease-out;
+  -webkit-transition: all 0.3s ease-out;
+  -moz-transition: all 0.3s ease-out;
+  -ms-transition: all 0.3s ease-out;
+  -o-transition: all 0.3s ease-out;
+}
+
+button:hover {
+  background-color: #ae67fa;
+}
+
+ul li {
+  list-style-type: none;
+}
+
+h1 {
+  font-size: 60px;
+  color: #ae67fa;
+}
+
+h2 {
+  font-size: 34px;
+}
+
+h1,
+h2 {
+  font-family: "ManropeBold", sans-serif;
+  background: linear-gradient(90deg, #ae67fa 1.84%, #f49867 102.67%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h3 {
+  font-family: "ManropeBold", sans-serif;
+  color: #fff;
+  font-size: 24px;
+}
+
+p {
+  font-size: 16px;
+  color: #fff;
+}
+
+.btn {
+  display: flex;
+  padding: 1rem 2rem;
+  background-color: transparent;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+
+.primary-btn {
+  background-color: #ff4820;
+}
+
+.section {
+  max-width: 1169px;
+  width: 100%;
+}
+
+.lined_header {
+  background: url("../assets/img/gradient_line.svg") no-repeat 0 0 transparent;
+  padding: 1rem 0;
+}
+
+/* Стили для Шапки */
+
+.header {
+  display: flex;
+  max-width: 1169px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 2rem 0;
+  position: fixed;
+  justify-content: space-between;
+  align-items: center;
+  background: #031b34;
+}
+
+.header .header-logo {
+  width: 162px;
+}
+
+.header .header__menu .menu {
+  display: flex;
+  column-gap: 2rem;
+}
+
+.header .header__menu .menu .menu__item a {
+  color: #fff;
+  border-bottom: 1px solid transparent;
+}
+
+.header .header__menu .menu .menu__item:hover a {
+  border-bottom-color: #fff;
+}
+
+.header .header__menu .menu .menu__item.active a {
+  color: #f49867;
+  border-bottom-color: #f49867;
+}
+
+.header .cta_buttons {
+  display: flex;
+  column-gap: 1rem;
+}
+
+/* Стили для первого экрана (Хиро секция) */
+
+.hero_section {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 1rem;
+  min-height: 60vh;
+  margin: 14rem 0 3rem;
+}
+
+.hero_section .hero_section__left {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  row-gap: 3rem;
+  width: 75%;
+}
+
+.hero_section .hero_section__left .left__description {
+  color: #81afdd;
+}
+
+.hero_section .hero_section__left .left__cta_buttons {
+  display: flex;
+  width: 100%;
+}
+
+.hero_section .hero_section__left .left__cta_buttons input[type="text"] {
+  min-width: 250px;
+  width: 70%;
+  padding: 8px 32px;
+  border-radius: 4px 0 0 4px;
+  border: 1px solid #052d56;
+  border-bottom: none;
+  background-color: #052d56;
+}
+
+.hero_section .hero_section__left .left__cta_buttons .btn {
+  border-radius: 0 4px 4px 0;
+}
+
+.hero_section .hero_section__right {
+  height: 100%;
+}
+
+.hero_section .hero_section__right img {
+  width: 100%;
+}
+
+/* Секция брендов */
+
+.brands_section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 0 6rem 0;
+  column-gap: 3rem;
+}
+
+/* Что такое Chat GPT */
+
+.what_is_chatgpt_section {
+  display: flex;
+  flex-direction: column;
+  padding: 3rem;
+  margin: 6rem 0;
+  row-gap: 7rem;
+  background: url(../assets/img/what_is_gpt_3_bg.svg) no-repeat 0 0 / cover;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__top {
+  display: flex;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__top .top__header {
+  flex: 30%;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__top .top__content {
+  flex: 65%;
+  color: #81afdd;
+  font-size: 14px;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__middle .middle__header {
+  width: 500px;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__middle a {
+  color: #ff8a71;
+  font-size: 16px;
+  border-bottom: 1px solid transparent;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__middle a:hover {
+  border-bottom: 1px solid #ff8a71;
+  transition: all 0.3s ease;
+  -webkit-transition: all 0.3s ease;
+  -moz-transition: all 0.3s ease;
+  -ms-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  column-gap: 2rem;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__bottom .bottom__container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+}
+
+.what_is_chatgpt_section
+  .what_is_chatgpt_section__bottom
+  .bottom__container
+  .container__content {
+  color: #81afdd;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Будущее наступило */
+
+.future_here {
+  display: flex;
+  column-gap: 6rem;
+  margin: 6rem 0 2rem;
+}
+
+.future_here .future_here__left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 2rem;
+  flex: 2;
+}
+
+.future_here .future_here__left .left__cta {
+  color: #f49867;
+  border-bottom: 1px solid transparent;
+}
+
+.future_here .future_here__left a:hover {
+  border-bottom: 1px solid #f49867;
+  transition: all 0.3s ease;
+  -webkit-transition: all 0.3s ease;
+  -moz-transition: all 0.3s ease;
+  -ms-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+}
+
+.future_here .future_here__right {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  row-gap: 3rem;
+}
+
+.future_here .future_here__right .right__container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.future_here .future_here__right .right__container .container__header {
+  width: 35%;
+}
+
+.future_here .future_here__right .right__container .container__content {
+  width: 55%;
+  color: #81afdd;
+}
+
+/* 4 страница */
+
+.page4 {
+  display: flex; /* 2 столбца в мое случае по горизонтали*/
+  justify-content: center; /* По центру стобцов элементы */
+  align-items: center; /* Центрируем контент по вертикали */
+  column-gap: 32px; /* Отступ между картинкой и текстом */
+  margin-bottom: 96px; /* Отступы сверху и снизу */
+  width: 100%; /* Размер таблицы у selection там чете 1к где то */
+}
+
+/* Общие настройки для обеих колонок */
+.page4_content_block {
+  width: 49%; /* Делаем колонки почти одинаковыми */
+}
+
+/* Левая колонка */
+.page4_visual {
+  display: flex; /* Блок внутри левой колонки */
+  justify-content: center; /* По центру эелемент горизонт */
+  align-items: center; /* По центру эелемент вертикаль */
+}
+
+/* ИМГЭ */
+.page4_visual img {
+  width: 100%; /* Рахмер ИМГЭ в блоке */
+  height: auto; /* Высота автоматически подстраивается под блок */
+  object-fit: contain; /* крч. Это выравнивание самой картинки, чтобы рамка была хотябы с одной стороны в упор */
+}
+
+/* Правая колонка */
+.page4_text {
+  display: flex; /* Блок внутри правой колонки */
+  flex-direction: column; /* Выравнивает эелементы по вертикали (друг под другом) */
+  align-items: flex-start; /* Прижимаем текст к левому краю колонки */
+  justify-content: center; /* Ну и снова по центру все элементы */
+}
+
+/* Запросить ранний доступ (право верх) */
+.page4_subtitle {
+  color: #81afdd; /* Было #fff, меняем на голубой */
+  font-size: 16px; /* Размер шрифта тхт */
+  margin-bottom: 1rem; /* Отступ снизу */
+}
+
+/* Превосходя все ожидания (право центр) */
+.page4_title {
+  font-family: "ManropeBold", sans-serif; /* Жирный грифт */
+  font-size: 42px; /* Размер шрифта */
+  margin-bottom: 1.5rem; /* Отступ снизу */
+}
+
+.page4_description {
+  color: #81afdd; /* Светло-синий цвет текста */
+  font-size: 16px; /* Размер текста */
+  margin-bottom: 2rem; /* Отступ снизу у текста синего  */
+}
+
+.orange-link {
+  color: #f49867; /* Оранжевый цвет ссылки */
+  border-bottom: 1px solid transparent; /* Подчеркивание как и в других */
+}
+
+.orange-link:hover {
+  border-bottom-color: #f49867;
+}
+
+/* СЕКЦИЯ CTA-БАННЕРА */
+
+.cta_banner {
+  display: flex; /* Текст и кнопка в один ряд */
+  justify-content: space-between; /* Текст влево, кнопка вправо */
+  align-items: center; /* Центрируем по вертикали */
+  background: linear-gradient(90deg, #ae67fa 0%, #f49867 100%); /* Градиентный фон */
+  border-radius: 10px; /* Скругление углов у баннера */
+  padding: 2.5rem 4rem; /* Внутренние отступы */
+  margin: 6rem 0; /* Отступы снаружи */
+  width: 100%; /* Занять всю ширину родителя */
+}
+
+/* Левая часть (текст) */
+.cta_banner__content {
+  display: flex; /* Включаем флекс */
+  flex-direction: column; /* Элементы друг под другом */
+  row-gap: 0.5rem; /* Отступ между надписью и заголовком */
+}
+
+/* Мелкая надпись сверху */
+.cta_banner__subtitle {
+  color: #000; /* Черный цвет */
+  font-size: 16px; /* Маленький шрифт */
+  font-family: "Manrope", sans-serif; /* Обычный шрифт */
+}
+
+/* Заголовок */
+.cta_banner__title {
+  color: #000; /* Черный цвет */
+  font-size: 32px; /* Размер шрифта */
+  line-height: 1.4; /* Межстрочный интервал */
+  background: none; /* Отменяем глобальный градиент у h2 */
+  -webkit-text-fill-color: initial; /* Отменяем прозрачность текста (чтобы был черным) */
+  font-family: "ManropeBold", sans-serif; /* Жирный шрифт */
+}
+
+/* Кнопка */
+.cta_banner__btn {
+  background-color: #000; /* Черный фон */
+  color: #fff; /* Белый текст */
+  font-size: 32px; /* Размер текста */
+  font-family: "ManropeBold", sans-serif; /* Жирный шрифт */
+  padding: 1rem 3rem; /* Внутренние отступы (делают кнопку широкой) */
+  border: none; /* Убираем рамку */
+  border-radius: 40px; /* Сильное скругление (эффект "таблетки") */
+  cursor: pointer; /* Курсор-ручка при наведении */
+  transition: all 0.3s ease; /* Плавная смена цвета */
+  white-space: nowrap; /* Текст в кнопке не переносится на новую строку */
+}
+
+/* Кнопка при наведении */
+.cta_banner__btn:hover {
+  background-color: #fff; /* Фон становится белым */
+  color: #000; /* Текст становится черным */
+}
+
+  .cta_banner__title br {
+    display: none; /* Убираем принудительный перенос строки на мобилках */
+  }
+
+/* Page 5 */
+
+.blog_section {
+  margin-top: 2rem; /* 32px сверху */
+  margin-bottom: 0; /* Убираем нижний отступ */
+}
+
+.blog_section__title {
+  font-size: 64px;
+  line-height: 1.3;
+  margin-bottom: 4rem;
+}
+
+/* Сетка карточек */
+.blog_section__grid {
+  display: grid; /* Включаем Grid */
+  grid-template-columns: repeat(3, 1fr); /* 3 колонки */
+  gap: 2rem; /* Отступы */
+}
+
+/* Базовые стили карточки */
+.blog_card {
+  background-color: #042c54; /* Темно-синий фон */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Картинка карточки */
+.blog_card__image {
+  width: 100%;
+  height: 220px;
+}
+
+.blog_card__image img {
+  width: 100%;
+  height: 100%;
+}
+
+/* Контент карточки */
+.blog_card__content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Растягивает блок, чтобы карточки были одной высоты */
+}
+
+/* Дата */
+.blog_card__date {
+  font-size: 16px;
+  color: #81afdd; /* Серо-голубой цвет (в тон основному тексту сайта) */
+  margin-bottom: 16px;
+}
+
+/* Многое Происходит, Мы Ведем об Этом Блог.*/
+.blog_card__title {
+  font-family: "ManropeBold", sans-serif;
+  font-size: 18px;
+  margin-bottom: 32px;
+  flex-grow: 1; /* Прижимает ссылку к низу */
+}
+
+/* Читать полную статью */
+.blog_card__link {
+  font-size: 16px;
+  color: #81afdd; /* Серо-голубой цвет */
+  margin-top: auto; /* Прижимает к низу */
+}
+
+/* Первая большая карточка */
+.blog_card--large {
+  grid-row: span 2; /* Занимает 2 строки */
+}
+
+.blog_card--large .blog_card__image {
+  height: 350px; /* Картинка больше */
+}
+
+.blog_card--large .blog_card__title {
+  font-size: 26px; /* Шрифт больше */
+}
+
+/* Page 6 */
+
+.cta_section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8rem 0; /* Большие отступы сверху и снизу */
+  text-align: center; /* Текст по центру */
+}
+
+.cta_section__title {
+  font-size: 48px; /* Крупный размер */
+  line-height: 1.3; /* Межстрочный интервал */
+  margin-bottom: 3rem; /* Отступ до кнопки */
+}
+
+.cta_section__btn {
+  padding: 1rem 2.5rem; /* Внутренние отступы */
+  font-size: 18px; /* Размер текста */
+  color: #fff;
+  background: transparent; /* Прозрачный фон */
+  border: 1px solid #81afdd; /* Тонкая рамка вокруг кнопки */
+  border-radius: 4px; /* Легкое скругление углов */
+  font-family: "Manrope", sans-serif; /* Обычный шрифт */
+  transition: all 0.3s ease; /* Плавная анимация при наведении */
+}
+
+
+/* Page 7 */
+
+.footer {
+  padding: 4rem 0 2rem; /* Отступы: сверху больше, снизу меньше */
+  border-top: 1px solid #042c54; /* Тонкая линия-разделитель сверху */
+}
+
+.footer__top {
+  display: flex; /* Включаем флекс для верхней части */
+  justify-content: space-between; /* Логотип влево, колонки вправо */
+  margin-bottom: 4rem; /* Отступ до нижней полоски с копирайтом */
+}
+
+/* Левая часть (Бренд) */
+.footer__brand {
+  flex: 1; /* Занимает 1 часть пространства */
+  max-width: 300px; /* Ограничиваем ширину */
+}
+
+.footer__logo {
+  font-family: "ManropeBold", sans-serif; /* Жирный шрифт */
+  font-size: 32px; /* Крупный размер */
+  margin-bottom: 1rem; /* Отступ снизу */
+}
+
+.footer__address {
+  font-size: 16px; /* Маленький шрифт */
+  margin-bottom: 2rem; /* Отступ до копирайта */
+}
+
+.footer__copyright {
+  font-size: 16px;
+  color: #fff;
+}
+
+/* Правая часть */
+.footer__links {
+  display: flex; /* Включаем флекс */
+  flex: 2; /* Занимает 2 части пространства */
+  justify-content: space-around; /* Равномерно распределяем колонки */
+  gap: 2rem; /* Отступ между колонками */
+}
+
+.footer__col-title {
+  font-family: "ManropeBold", sans-serif;
+  font-size: 32px;
+  color: #fff;
+  margin-bottom: 1.5rem; /* Отступ до ссылок */
+}
+
+.footer__column ul {
+  display: flex;
+  flex-direction: column; /* Ссылки друг под другом */
+  row-gap: 1rem; /* Отступ между ссылками */
+}
+
+.footer__column a {
+  font-size: 16px;
+  color: #fff;
+  line-height: 1.5;
+}
+
+.footer__column a:hover {
+  color: #f49867; /* При наведении ссылка становится оранжевой */
+}
+
+/* Нижняя полоска с копирайтом */
+.footer__bottom {
+  text-align: center; /* По центру */
+  font-size: 12px;
+  color: #fff;
+  padding-top: 2rem; /* Отступ сверху */
+}
+
+/* Медиа запросы для адаптива */
+
+@media screen and (max-width: 768px) {
+  .footer__top {
+    flex-direction: column; /* Логотип и колонки друг под другом */
+    gap: 3rem; /* Отступ между ними */
+  }
+
+  .footer__links {
+    flex-direction: column; /* Колонки друг под другом на телефоне */
+    gap: 2rem;
+  }
+
+  .cta_banner {
+    flex-direction: column;
+    text-align: center;
+    row-gap: 2rem;
+    padding: 2rem;
+  }
+
+  .cta_banner__title br {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .header {
+    flex-direction: column;
+  }
+}
